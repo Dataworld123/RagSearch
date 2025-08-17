@@ -1,0 +1,7 @@
+[project]
+name = "ragsearch"
+version = "0.1.0"
+description = "This is rag and search project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []

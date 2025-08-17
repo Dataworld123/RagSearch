@@ -1,0 +1,22 @@
+1. -> # using uv
+uv init -for initialization
+uv venv -for virtual environment
+uv run -for running the code
+.venv/Scripts/activate - for acticate virtual environment
+
+2. ->
+add requiremnts.txt
+install requiremnts.txt -> uv pip install -r requiremnts.txt
+
+3. -> for test fastapi
+
+run command -> uvicorn main:app --reload (run backend)
+
+4. set .env api key
+
+5 . build backend 
+  1. setup config file
+
+6. Build frontend
+
+Run-> streamlit run app.py
